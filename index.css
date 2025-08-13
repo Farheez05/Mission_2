@@ -1,0 +1,129 @@
+/* CSS Styling */
+        body {
+            background: linear-gradient(135deg, #e0eafc, #cfdef3);
+            font-family: 'Arial', sans-serif;
+            /* margin and padding with 0 removes extra spaces around edges */
+            margin: 0;
+            padding: 0;
+            /* 100vh makes the page at least as tall as the screen */
+            min-height: 100vh;
+            /* flex, column centre- centres everything vertically and stacks in a column */
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Fixed invalid value */
+        }
+        
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            max-width: 1200px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+
+        .profile-pic {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 20px;
+            /* transition make it grow smoothly when hovered */
+            transition: transform 2ms ease-in-out;
+        }
+        /* scale - when hovering over the picture it grows 10% bigger */
+       
+        .profile-pic:hover {
+            transform: scale(1.1);
+        }
+
+        .content {
+            flex: 1;
+            min-width: 300px;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: #333;
+            text-align: center;
+            margin-bottom: 10px 0px;
+            padding-right: 25%;
+            animation: fadeIn 2s ease-in;
+        }
+
+        p {
+            font-size: 1.1em;
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        a {
+            color: #0066cc;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+        /* changes the link into a darker blur when hovered */
+        a:hover {
+            color: #003366;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 500px;
+            margin: 20px auto;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            padding: 10px;
+            font-size: 1em;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .contact-form button {
+            padding: 10px;
+            background-color: #0066cc;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s ease;
+        }
+
+        .contact-form button:hover {
+            background-color: #003366;
+        }
+        /* creates animation called fadein */
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* media - changes styles when the screen is smaller than 600 pixel */
+    
+        @media (max-width: 600px) {
+            .container {
+                /* stacks items vertically and centres it */
+                flex-direction: column;  
+                align-items: center;
+            }
+
+            .profile-pic {
+                width: 150px;
+                height: 150px;
+            }
+        }
+
+       

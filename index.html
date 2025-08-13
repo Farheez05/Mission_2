@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+                Farhaan's Portfolio
+    </title>
+    <!-- Connecting html to css -->
+    <link rel="stylesheet" href="index.css" / >
+   
+         <!--logo / animation  -->
+         
+</head>
+<body>
+  
+    <!-- Div- box that holds things together -->
+
+    <div class="container">
+
+        <!-- class = container gives the div box a name so i can style it later on css -->
+         <!-- alt is the description and class-profile pic -gives the image a name for styling in css -->
+
+        <img src="farhaan.jpg" alt="Profile Picture" class="profile-pic">
+
+        <!-- using div class content to have another box to hold texts, linksv in order to style it in css-->
+        <div class="content">
+
+            <!-- using h1 - main title to style the h1- my name in css -->
+            <h1 id="main-title">Farhaan Farheez</h1>
+            <p>Welcome to my personal portfolio! I'm a passionate web developer learning HTML, CSS, and JavaScript. This page showcases my skills and projects. Feel free to explore and get in touch!</p>
+
+            <!-- Linking to my Github and Linkedin (which i need to work on) -->
+            <p>Check out my work on <a href="https://github.com/Farheez05/my-second-repository" target="_blank">GitHub</a>
+             or connect with me on <a href="https://linkedin.com" target="_blank">LinkedIn</a>.</p>
+        </div>
+    </div>
+    <!-- Now making the contact us page -->
+    <div class="container">
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+
+            <!-- rows make it 5lines tall-extra msg space -->
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+
+        <!-- need to put in the get/post method to send the email-Pending -->
+            <button type="submit" value="submit">Send Message </button>
+        </form>
+    </div>
+       <script src="scripts.js"></script>
+</body>
+</html>
